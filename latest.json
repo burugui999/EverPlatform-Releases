@@ -1,10 +1,10 @@
 {
-  "versionCode": 1327,
-  "versionName": "0.13.27",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.13.27/EverPlatform-0.13.27.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.13.27/apk/EverPlatform-0.13.27.apk",
-  "size": 6187522,
-  "sha256": "f856d939a920bf0e12dbdeec7fabbd41a52f78d3ee4f5f6fa3a008d37aab9191",
-  "notes": "Contact column shows the full name and number, and Settings now offers a light/dark theme switch.",
+  "versionCode": 1400,
+  "versionName": "0.14.0",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.14.0/EverPlatform-0.14.0.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.14.0/apk/EverPlatform-0.14.0.apk",
+  "size": 6205398,
+  "sha256": "fd3a611527adb6d8dcb5ddacb6c645330c2279236a9672e567550e5cd385dea8",
+  "notes": "The interface can now run in Simplified Chinese, switchable in Settings; work order data, logs and Excel exports stay as they were.",
   "publishedAt": "2026-12-19"
 }
