@@ -1,9 +1,9 @@
 {
-  "versionCode": 1312,
-  "versionName": "0.13.12",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.13.12/EverPlatform-0.13.12.apk",
-  "size": 6121365,
-  "sha256": "cecefc4f4729c8666039bc7e37f57791e9ff0e524c60f24cefca806fc1b90c27",
-  "notes": "Environment check tightened: system version and chip model must both meet the requirement; otherwise the app shows 'Device not supported' and exits. Thresholds live only in DeviceCompat.",
+  "versionCode": 1313,
+  "versionName": "0.13.13",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.13.13/EverPlatform-0.13.13.apk",
+  "size": 6125765,
+  "sha256": "f461d78e9981f7e1946b71a8a5458126dde85445dee26b8ef0dd4c44fd9c182a",
+  "notes": "About page now shows this device's Android version, SoC and board plus whether it passes the environment check; the unsupported dialog echoes the detected Android version and chip string.",
   "publishedAt": "2026-12-19"
 }
