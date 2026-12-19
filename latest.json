@@ -1,9 +1,9 @@
 {
-  "versionCode": 1310,
-  "versionName": "0.13.10",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.13.10/EverPlatform-0.13.10.apk",
-  "size": 6116705,
-  "sha256": "0b0e97a31a143baef67e303bcb6b3c96a05c80ab2e949074cac7c764efa6111e",
-  "notes": "Detail page reorganised into three sections with dividers: basics (number, status+hours, region, unit, contact), request (service item, requirements), handling (solution, attachments), with creator/finisher times at the bottom.",
+  "versionCode": 1311,
+  "versionName": "0.13.11",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.13.11/EverPlatform-0.13.11.apk",
+  "size": 6121201,
+  "sha256": "186f4c7bf67e51af478e3fee020b97b154af8d2b3619e0bcea255e0ab77857a6",
+  "notes": "Check for updates moved to the overflow menu above About; auto-check switch lives on the update page; Settings is system settings only. Added a device gate: this build only runs on Qualcomm Snapdragon.",
   "publishedAt": "2026-12-19"
 }
