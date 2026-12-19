@@ -1,10 +1,10 @@
 {
-  "versionCode": 1325,
-  "versionName": "0.13.25",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.13.25/EverPlatform-0.13.25.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.13.25/apk/EverPlatform-0.13.25.apk",
-  "size": 6181610,
-  "sha256": "cdb40558c2a19cfc61ef1cdbb91067a05bf83d293ce2e667ebdec631ef647966",
-  "notes": "The landscape work order list now keeps every column aligned, and the 20-character order number is shown in full.",
+  "versionCode": 1326,
+  "versionName": "0.13.26",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.13.26/EverPlatform-0.13.26.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.13.26/apk/EverPlatform-0.13.26.apk",
+  "size": 6181830,
+  "sha256": "61bd868e9772a44d928dc3478850f38a2213706dd4c84e617ced86ce8b430e7a",
+  "notes": "Landscape list columns are re-measured: date only, full order number, wider description.",
   "publishedAt": "2026-12-19"
 }
