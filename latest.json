@@ -1,10 +1,10 @@
 {
-  "versionCode": 1322,
-  "versionName": "0.13.22",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.13.22/EverPlatform-0.13.22.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.13.22/apk/EverPlatform-0.13.22.apk",
-  "size": 6171366,
-  "sha256": "bbaaa746946870352bd9ada108fd673dd5c572b0fcae785d6f4d13f8be2772b3",
-  "notes": "Excel export now covers every work order field and splits into one sheet per service category.",
+  "versionCode": 1323,
+  "versionName": "0.13.23",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.13.23/EverPlatform-0.13.23.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.13.23/apk/EverPlatform-0.13.23.apk",
+  "size": 6174854,
+  "sha256": "2982af81ddf0fb2fe02784b4f3397e14afca9631eacfc57d3cef4a2b76a2396f",
+  "notes": "Excel export is tighter (no index column, auto widths, uniform row height); the list jumps to the top after creating an order; required fields are enforced.",
   "publishedAt": "2026-12-19"
 }
