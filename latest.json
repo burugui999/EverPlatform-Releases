@@ -1,9 +1,9 @@
 {
-  "versionCode": 1307,
-  "versionName": "0.13.7",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.13.7/EverPlatform-0.13.7.apk",
-  "size": 6110309,
-  "sha256": "88b55d5625f1ce2695f092a59ce450550b087d98dd394f609925403473ed1f55",
-  "notes": "Footer shows only the version number (tap still opens Logs); overflow menu entry renamed from 'About & logs' to 'About'; added README.",
+  "versionCode": 1308,
+  "versionName": "0.13.8",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.13.8/EverPlatform-0.13.8.apk",
+  "size": 6110521,
+  "sha256": "038eddf6791a5f256c8414b72403476d9df6ddd2ca589cd337ad0146ab156e76",
+  "notes": "Detail page header: order number on its own line; status chip moved to the next line with the work-hours label right after it, both left aligned.",
   "publishedAt": "2026-12-19"
 }
