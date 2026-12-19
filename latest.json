@@ -1,0 +1,9 @@
+{
+  "versionCode": 1306,
+  "versionName": "0.13.6",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.13.6/EverPlatform-0.13.6.apk",
+  "size": 6110505,
+  "sha256": "7c09da9490e4508c85c9a203fe57ec6054b601a44f919fa99bb52a96d3fb7076",
+  "notes": "Online update: app checks GitHub for a new version, downloads it and hands it to the system installer. Settings gets an Update section; new Update page. Also: detail page read-only view, names inside Created/Finished lines, Profile page, Logs page.",
+  "publishedAt": "2026-12-19"
+}
