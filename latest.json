@@ -1,9 +1,9 @@
 {
-  "versionCode": 1309,
-  "versionName": "0.13.9",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.13.9/EverPlatform-0.13.9.apk",
-  "size": 6114889,
-  "sha256": "7d08f56f7ada4514bf73b33951d313c6730d0d46b5dc870588dc0875416f6065",
-  "notes": "Update check now asks the GitHub Releases API first (never cached), then raw with a cache-busting timestamp. Update page shows which source answered.",
+  "versionCode": 1310,
+  "versionName": "0.13.10",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.13.10/EverPlatform-0.13.10.apk",
+  "size": 6116705,
+  "sha256": "0b0e97a31a143baef67e303bcb6b3c96a05c80ab2e949074cac7c764efa6111e",
+  "notes": "Detail page reorganised into three sections with dividers: basics (number, status+hours, region, unit, contact), request (service item, requirements), handling (solution, attachments), with creator/finisher times at the bottom.",
   "publishedAt": "2026-12-19"
 }
