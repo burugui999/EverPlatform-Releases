@@ -1,10 +1,10 @@
 {
-  "versionCode": 1319,
-  "versionName": "0.13.19",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.13.19/EverPlatform-0.13.19.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.13.19/apk/EverPlatform-0.13.19.apk",
-  "size": 6155826,
-  "sha256": "031c5a00f9dae39d51c72dc092d2e694c709da971e1686347538f3c2b90acc5c",
-  "notes": "Work order list gets region/service/date filters; tapping a landscape row now opens the detail page; landscape rows have side padding.",
+  "versionCode": 1320,
+  "versionName": "0.13.20",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.13.20/EverPlatform-0.13.20.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.13.20/apk/EverPlatform-0.13.20.apk",
+  "size": 6160210,
+  "sha256": "24e6eac43c085612cdf6d7191e3b91c1a21a5e8ae9f2ddfdcec86d204671bf42",
+  "notes": "Environment check now hard-blocks unsupported vendors and Android containers on launch; the unsupported dialog lists which item fails.",
   "publishedAt": "2026-12-19"
 }
