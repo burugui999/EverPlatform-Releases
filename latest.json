@@ -1,10 +1,10 @@
 {
-  "versionCode": 1321,
-  "versionName": "0.13.21",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.13.21/EverPlatform-0.13.21.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.13.21/apk/EverPlatform-0.13.21.apk",
-  "size": 6160118,
-  "sha256": "94e7dfa8de0c3bf4aa644eb30186997325e8c4b2bfbc151b5671f191b17a01f6",
-  "notes": "Environment check refined; the changelog keeps it at a high level.",
+  "versionCode": 1322,
+  "versionName": "0.13.22",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.13.22/EverPlatform-0.13.22.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.13.22/apk/EverPlatform-0.13.22.apk",
+  "size": 6171366,
+  "sha256": "bbaaa746946870352bd9ada108fd673dd5c572b0fcae785d6f4d13f8be2772b3",
+  "notes": "Excel export now covers every work order field and splits into one sheet per service category.",
   "publishedAt": "2026-12-19"
 }
