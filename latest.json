@@ -1,10 +1,10 @@
 {
-  "versionCode": 1315,
-  "versionName": "0.13.15",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.13.15/EverPlatform-0.13.15.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.13.15/apk/EverPlatform-0.13.15.apk",
-  "size": 6163937,
-  "sha256": "ece5300d4bc7734dec8c207f720815b1b08145183cd125275624acf33e4ad9f3",
-  "notes": "Landscape work order list is now a compact one-row-per-order list; removed install-from-file on the update page.",
+  "versionCode": 1316,
+  "versionName": "0.13.16",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.13.16/EverPlatform-0.13.16.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.13.16/apk/EverPlatform-0.13.16.apk",
+  "size": 6133725,
+  "sha256": "cefc182b871f7d243da5bb93b3142ede0fb43876d43f992d26291a7736d15b0d",
+  "notes": "Landscape work order list is a compact one-row-per-order list; install-from-file removed; check-for-updates no longer stops at a stale source.",
   "publishedAt": "2026-12-19"
 }
