@@ -1,9 +1,9 @@
 {
-  "versionCode": 1311,
-  "versionName": "0.13.11",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.13.11/EverPlatform-0.13.11.apk",
-  "size": 6121201,
-  "sha256": "186f4c7bf67e51af478e3fee020b97b154af8d2b3619e0bcea255e0ab77857a6",
-  "notes": "Check for updates moved to the overflow menu above About; auto-check switch lives on the update page; Settings is system settings only. Added a device gate: this build only runs on Qualcomm Snapdragon.",
+  "versionCode": 1312,
+  "versionName": "0.13.12",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.13.12/EverPlatform-0.13.12.apk",
+  "size": 6121365,
+  "sha256": "cecefc4f4729c8666039bc7e37f57791e9ff0e524c60f24cefca806fc1b90c27",
+  "notes": "Environment check tightened: system version and chip model must both meet the requirement; otherwise the app shows 'Device not supported' and exits. Thresholds live only in DeviceCompat.",
   "publishedAt": "2026-12-19"
 }
