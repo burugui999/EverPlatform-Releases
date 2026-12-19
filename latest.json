@@ -1,10 +1,10 @@
 {
-  "versionCode": 1317,
-  "versionName": "0.13.17",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.13.17/EverPlatform-0.13.17.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.13.17/apk/EverPlatform-0.13.17.apk",
-  "size": 6133289,
-  "sha256": "6afb707471215eacf7a83c886a2ed6185141db5c36ed5a253cb01599eead35cd",
-  "notes": "Check-for-updates reads a purged jsDelivr manifest, so a fresh release shows up immediately.",
+  "versionCode": 1318,
+  "versionName": "0.13.18",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.13.18/EverPlatform-0.13.18.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.13.18/apk/EverPlatform-0.13.18.apk",
+  "size": 6133405,
+  "sha256": "7a74e5d36dfd4f147856bf2648d33ec806632cd3b551714d174502e30fdebdc1",
+  "notes": "Check-for-updates now asks gh-proxy first; jsDelivr delivers the APK.",
   "publishedAt": "2026-12-19"
 }
