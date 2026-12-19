@@ -1,10 +1,10 @@
 {
-  "versionCode": 1323,
-  "versionName": "0.13.23",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.13.23/EverPlatform-0.13.23.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.13.23/apk/EverPlatform-0.13.23.apk",
-  "size": 6174854,
-  "sha256": "2982af81ddf0fb2fe02784b4f3397e14afca9631eacfc57d3cef4a2b76a2396f",
-  "notes": "Excel export is tighter (no index column, auto widths, uniform row height); the list jumps to the top after creating an order; required fields are enforced.",
+  "versionCode": 1324,
+  "versionName": "0.13.24",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.13.24/EverPlatform-0.13.24.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.13.24/apk/EverPlatform-0.13.24.apk",
+  "size": 6181258,
+  "sha256": "8adcbcbf4971d01e0027439dfd3dabfc6cc4085018d0d82ef9bcea9179b0cae7",
+  "notes": "Excel rows are tighter and the header row keeps its default height; order numbers count up per category per day; typing a contact name or phone now offers matches that fill region and unit.",
   "publishedAt": "2026-12-19"
 }
