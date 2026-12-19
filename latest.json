@@ -1,10 +1,10 @@
 {
-  "versionCode": 1320,
-  "versionName": "0.13.20",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.13.20/EverPlatform-0.13.20.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.13.20/apk/EverPlatform-0.13.20.apk",
-  "size": 6160210,
-  "sha256": "24e6eac43c085612cdf6d7191e3b91c1a21a5e8ae9f2ddfdcec86d204671bf42",
-  "notes": "Environment check now hard-blocks unsupported vendors and Android containers on launch; the unsupported dialog lists which item fails.",
+  "versionCode": 1321,
+  "versionName": "0.13.21",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.13.21/EverPlatform-0.13.21.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.13.21/apk/EverPlatform-0.13.21.apk",
+  "size": 6160118,
+  "sha256": "94e7dfa8de0c3bf4aa644eb30186997325e8c4b2bfbc151b5671f191b17a01f6",
+  "notes": "Environment check refined; the changelog keeps it at a high level.",
   "publishedAt": "2026-12-19"
 }
