@@ -1,10 +1,10 @@
 {
-  "versionCode": 1516,
-  "versionName": "0.15.16",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.15.16/EverPlatform-0.15.16.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.15.16/apk/EverPlatform-0.15.16.apk",
-  "size": 7247494,
-  "sha256": "624897e51cd8a2397a1bb7474bcd07dc61f2688851f2c5243756b91ecb162782",
-  "notes": "Work order pending as muted subtitle",
+  "versionCode": 1517,
+  "versionName": "0.15.17",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.15.17/EverPlatform-0.15.17.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.15.17/apk/EverPlatform-0.15.17.apk",
+  "size": 7247534,
+  "sha256": "e5e0e8f54d95d31e2b73fe10d74269c1e7265fa7de5db85212175448cb72bd34",
+  "notes": "Pending hint inline and lighter",
   "publishedAt": "2026-12-21"
 }
