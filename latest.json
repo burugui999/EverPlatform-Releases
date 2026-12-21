@@ -1,10 +1,10 @@
 {
-  "versionCode": 1412,
-  "versionName": "0.14.12",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.14.12/EverPlatform-0.14.12.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.14.12/apk/EverPlatform-0.14.12.apk",
-  "size": 6280759,
-  "sha256": "4c93e4352130bf04cd182e1827edf5f1081cf48ebf9bc960d969d61ee8a42bbf",
-  "notes": "Thumbnail column tightened to the text height; smaller search field and filter button.",
+  "versionCode": 1413,
+  "versionName": "0.14.13",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.14.13/EverPlatform-0.14.13.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.14.13/apk/EverPlatform-0.14.13.apk",
+  "size": 6272866,
+  "sha256": "e0731ccc8c9d74c033b9587b328e358f209eef0267b714535b23e5efc2253020",
+  "notes": "Thumbnail column centered in the card, single-line text rows, landscape detail uses a 3:2 text/photo split with tap-to-zoom.",
   "publishedAt": "2026-12-21"
 }
