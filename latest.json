@@ -1,10 +1,10 @@
 {
-  "versionCode": 1406,
-  "versionName": "0.14.6",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.14.6/EverPlatform-0.14.6.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.14.6/apk/EverPlatform-0.14.6.apk",
-  "size": 6261291,
-  "sha256": "033cd5bc7860a092b716b3f194a6e79c9794cb5b61c0ef13c8c1b365c53dc631",
-  "notes": "Removed field hint texts in settings and form; work order list now paginated (default 10 per page, configurable in Settings).",
+  "versionCode": 1407,
+  "versionName": "0.14.7",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.14.7/EverPlatform-0.14.7.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.14.7/apk/EverPlatform-0.14.7.apk",
+  "size": 6261823,
+  "sha256": "7308ae5b9b6d6f79a3a827b693a9e82f1fe1a7553e4ede3f210eb8f2ab8c7ce5",
+  "notes": "Suggestion chips in yellow outline; add-plus moved into text field as end icon; module cards without subtitles.",
   "publishedAt": "2026-12-21"
 }
