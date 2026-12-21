@@ -1,10 +1,10 @@
 {
-  "versionCode": 1408,
-  "versionName": "0.14.8",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.14.8/EverPlatform-0.14.8.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.14.8/apk/EverPlatform-0.14.8.apk",
-  "size": 6266123,
-  "sha256": "eb717155733f8d2a73fe59e4f44760934585fdc44b19d13b856616b9c1326ace",
-  "notes": "Share now offers save-to-folder or send-to-app; review sheet can be shared too.",
+  "versionCode": 1409,
+  "versionName": "0.14.9",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.14.9/EverPlatform-0.14.9.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.14.9/apk/EverPlatform-0.14.9.apk",
+  "size": 6265095,
+  "sha256": "188655705e3cecd4e719c201261e28289b281baf451d97365413670cee832c73",
+  "notes": "Card spacing unified with contact on its own row; share opens the system sheet directly again; menu renamed to data/review sheet.",
   "publishedAt": "2026-12-21"
 }
