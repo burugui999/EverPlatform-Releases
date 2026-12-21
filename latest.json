@@ -1,10 +1,10 @@
 {
-  "versionCode": 1402,
-  "versionName": "0.14.2",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.14.2/EverPlatform-0.14.2.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.14.2/apk/EverPlatform-0.14.2.apk",
-  "size": 6245247,
-  "sha256": "24d88207778d6c29d74c2664214281f9b1ccc96cd0835d7b8b46d93bf5c1a9d4",
-  "notes": "Changelog renders as Markdown; About page trimmed (Hotmail contact); device info moved to its own page.",
-  "publishedAt": "2026-12-19"
+  "versionCode": 1403,
+  "versionName": "0.14.3",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.14.3/EverPlatform-0.14.3.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.14.3/apk/EverPlatform-0.14.3.apk",
+  "size": 6250543,
+  "sha256": "d6c657ad5ae5d6464fec0a876544662d87d2e73f4bb5d80a6cc67b8026a82d19",
+  "notes": "New review-sheet export for management: 3-level region, service item with score, no attachments.",
+  "publishedAt": "2026-12-21"
 }
