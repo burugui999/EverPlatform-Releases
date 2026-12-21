@@ -1,10 +1,10 @@
 {
-  "versionCode": 1414,
-  "versionName": "0.14.14",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.14.14/EverPlatform-0.14.14.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.14.14/apk/EverPlatform-0.14.14.apk",
-  "size": 6352904,
-  "sha256": "ec9fb0e97d17df2dca95cb987786d0f233512844c25e5bf7701fd924ec070790",
-  "notes": "Duplicating a work order now only prefills the editor and writes to the database after Save.",
+  "versionCode": 1415,
+  "versionName": "0.14.15",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.14.15/EverPlatform-0.14.15.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.14.15/apk/EverPlatform-0.14.15.apk",
+  "size": 6501993,
+  "sha256": "b4fff2f7b219ff77635b6ed0078c6a6629fbdcc7c3d41e4833a14a96460245c3",
+  "notes": "New launcher icon: blue E monogram with adaptive background and monochrome layer.",
   "publishedAt": "2026-12-21"
 }
