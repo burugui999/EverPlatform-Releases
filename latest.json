@@ -1,10 +1,10 @@
 {
-  "versionCode": 1505,
-  "versionName": "0.15.5",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.15.5/EverPlatform-0.15.5.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.15.5/apk/EverPlatform-0.15.5.apk",
-  "size": 6765211,
-  "sha256": "2f6a08ec2d8e02a6f9618ee7df96cf6178543601d1c6badfd48ca7b87a0b9784",
-  "notes": "English mail storage folders, attachment state follows files in the cache folder",
+  "versionCode": 1506,
+  "versionName": "0.15.6",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.15.6/EverPlatform-0.15.6.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.15.6/apk/EverPlatform-0.15.6.apk",
+  "size": 6765411,
+  "sha256": "b5c63950c6a7fa8ebd6b66b72ebdda1c14fd9105e89bf1ce2326b5161109fcaa",
+  "notes": "Attachment names always come from the server message; downloads overwrite instead of appending suffixes",
   "publishedAt": "2026-12-21"
 }
