@@ -1,10 +1,10 @@
 {
-  "versionCode": 1413,
-  "versionName": "0.14.13",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.14.13/EverPlatform-0.14.13.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.14.13/apk/EverPlatform-0.14.13.apk",
-  "size": 6272866,
-  "sha256": "e0731ccc8c9d74c033b9587b328e358f209eef0267b714535b23e5efc2253020",
-  "notes": "Thumbnail column centered in the card, single-line text rows, landscape detail uses a 3:2 text/photo split with tap-to-zoom.",
+  "versionCode": 1414,
+  "versionName": "0.14.14",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.14.14/EverPlatform-0.14.14.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.14.14/apk/EverPlatform-0.14.14.apk",
+  "size": 6352904,
+  "sha256": "ec9fb0e97d17df2dca95cb987786d0f233512844c25e5bf7701fd924ec070790",
+  "notes": "Duplicating a work order now only prefills the editor and writes to the database after Save.",
   "publishedAt": "2026-12-21"
 }
