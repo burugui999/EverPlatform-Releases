@@ -1,10 +1,10 @@
 {
-  "versionCode": 1416,
-  "versionName": "0.14.16",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.14.16/EverPlatform-0.14.16.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.14.16/apk/EverPlatform-0.14.16.apk",
-  "size": 6375046,
-  "sha256": "c58c33287a555e440bae7a0e8ed6b36d48ba7945b6272573848c38f6f1d4a62e",
-  "notes": "Icon: smaller blue E on white, monochrome layer removed.",
+  "versionCode": 1417,
+  "versionName": "0.14.17",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.14.17/EverPlatform-0.14.17.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.14.17/apk/EverPlatform-0.14.17.apk",
+  "size": 6273034,
+  "sha256": "51a03fccd004d3f0b597e0b9c1d47ee982099694e3c0789942456ed7a9f307b3",
+  "notes": "Launcher icon reverted to the previous design.",
   "publishedAt": "2026-12-21"
 }
