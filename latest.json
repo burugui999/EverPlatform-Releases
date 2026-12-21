@@ -1,10 +1,10 @@
 {
-  "versionCode": 1407,
-  "versionName": "0.14.7",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.14.7/EverPlatform-0.14.7.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.14.7/apk/EverPlatform-0.14.7.apk",
-  "size": 6261823,
-  "sha256": "7308ae5b9b6d6f79a3a827b693a9e82f1fe1a7553e4ede3f210eb8f2ab8c7ce5",
-  "notes": "Suggestion chips in yellow outline; add-plus moved into text field as end icon; module cards without subtitles.",
+  "versionCode": 1408,
+  "versionName": "0.14.8",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.14.8/EverPlatform-0.14.8.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.14.8/apk/EverPlatform-0.14.8.apk",
+  "size": 6266123,
+  "sha256": "eb717155733f8d2a73fe59e4f44760934585fdc44b19d13b856616b9c1326ace",
+  "notes": "Share now offers save-to-folder or send-to-app; review sheet can be shared too.",
   "publishedAt": "2026-12-21"
 }
