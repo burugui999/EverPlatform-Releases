@@ -1,10 +1,10 @@
 {
-  "versionCode": 1519,
-  "versionName": "0.15.19",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.15.19/EverPlatform-0.15.19.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.15.19/apk/EverPlatform-0.15.19.apk",
-  "size": 7264211,
-  "sha256": "1d0427351bbec46e6727546ca70cf15a7ac402bef05283bc1d0fc9c67238e3f7",
-  "notes": "Weekly report module for OA credentials",
+  "versionCode": 1600,
+  "versionName": "0.16.0",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.16.0/EverPlatform-0.16.0.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.16.0/apk/EverPlatform-0.16.0.apk",
+  "size": 7258307,
+  "sha256": "ba9278e8b977d29a32b8c033f02e80088f4b12e2b67ab6f81e7511f1ac4d08aa",
+  "notes": "Weekly report module, no android or chip gate",
   "publishedAt": "2026-12-22"
 }
