@@ -1,10 +1,10 @@
 {
-  "versionCode": 1415,
-  "versionName": "0.14.15",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.14.15/EverPlatform-0.14.15.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.14.15/apk/EverPlatform-0.14.15.apk",
-  "size": 6501993,
-  "sha256": "b4fff2f7b219ff77635b6ed0078c6a6629fbdcc7c3d41e4833a14a96460245c3",
-  "notes": "New launcher icon: blue E monogram with adaptive background and monochrome layer.",
+  "versionCode": 1416,
+  "versionName": "0.14.16",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.14.16/EverPlatform-0.14.16.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.14.16/apk/EverPlatform-0.14.16.apk",
+  "size": 6375046,
+  "sha256": "c58c33287a555e440bae7a0e8ed6b36d48ba7945b6272573848c38f6f1d4a62e",
+  "notes": "Icon: smaller blue E on white, monochrome layer removed.",
   "publishedAt": "2026-12-21"
 }
