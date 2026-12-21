@@ -1,10 +1,10 @@
 {
-  "versionCode": 1508,
-  "versionName": "0.15.8",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.15.8/EverPlatform-0.15.8.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.15.8/apk/EverPlatform-0.15.8.apk",
-  "size": 6769093,
-  "sha256": "101ff1a7182095338865f9c8782061d1805256d7444280175a2749020215477a",
-  "notes": "Signature editor moved into the mail page",
+  "versionCode": 1509,
+  "versionName": "0.15.9",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.15.9/EverPlatform-0.15.9.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.15.9/apk/EverPlatform-0.15.9.apk",
+  "size": 6773385,
+  "sha256": "cabdf40d4dc81ec4bbfd7624d9c5f96b368631cdb2254a35b1041ade567f6e42",
+  "notes": "HTML signature separator, signature dialog spacing, list cache eviction by cache time",
   "publishedAt": "2026-12-21"
 }
