@@ -1,10 +1,10 @@
 {
-  "versionCode": 1503,
-  "versionName": "0.15.3",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.15.3/EverPlatform-0.15.3.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.15.3/apk/EverPlatform-0.15.3.apk",
-  "size": 6748511,
-  "sha256": "626bf22b0b52a1bfe7ce949eea0a10d1e4ae1f2b8147ab38e58c04f7684fb4a1",
-  "notes": "Fix contacts screen crash, decode attachment names, new mail row style",
+  "versionCode": 1504,
+  "versionName": "0.15.4",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.15.4/EverPlatform-0.15.4.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.15.4/apk/EverPlatform-0.15.4.apk",
+  "size": 6764499,
+  "sha256": "152b12a05c773a1038a7a1705b2c67b1520e849f04a7847aa8f92af3e6bbb65f",
+  "notes": "Mail cache limits with rolling eviction, persisted attachment records, blue Download/View action, new mail row layout",
   "publishedAt": "2026-12-21"
 }
