@@ -1,10 +1,10 @@
 {
-  "versionCode": 1403,
-  "versionName": "0.14.3",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.14.3/EverPlatform-0.14.3.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.14.3/apk/EverPlatform-0.14.3.apk",
-  "size": 6250543,
-  "sha256": "d6c657ad5ae5d6464fec0a876544662d87d2e73f4bb5d80a6cc67b8026a82d19",
-  "notes": "New review-sheet export for management: 3-level region, service item with score, no attachments.",
+  "versionCode": 1404,
+  "versionName": "0.14.4",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.14.4/EverPlatform-0.14.4.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.14.4/apk/EverPlatform-0.14.4.apk",
+  "size": 6254099,
+  "sha256": "de45818cbe6e5d43f37968309f74c9f4c9b961ddaa21347d308c264f90ceb72d",
+  "notes": "Review sheet reworked: user/extended unit columns, attachments back, per-category sheets, current month only, year-month-name file title.",
   "publishedAt": "2026-12-21"
 }
