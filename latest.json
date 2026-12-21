@@ -1,10 +1,10 @@
 {
-  "versionCode": 1405,
-  "versionName": "0.14.5",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.14.5/EverPlatform-0.14.5.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.14.5/apk/EverPlatform-0.14.5.apk",
-  "size": 6254755,
-  "sha256": "1653f1f6f7288ac33eb1ccf108a6d6cfcefce2428cb9a5941237566bd00f7812",
-  "notes": "Review sheet: created-at column moved next to order no; scores keep raw precision (0.75); attachments anchored to column P.",
+  "versionCode": 1406,
+  "versionName": "0.14.6",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.14.6/EverPlatform-0.14.6.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.14.6/apk/EverPlatform-0.14.6.apk",
+  "size": 6261291,
+  "sha256": "033cd5bc7860a092b716b3f194a6e79c9794cb5b61c0ef13c8c1b365c53dc631",
+  "notes": "Removed field hint texts in settings and form; work order list now paginated (default 10 per page, configurable in Settings).",
   "publishedAt": "2026-12-21"
 }
