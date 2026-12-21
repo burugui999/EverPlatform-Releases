@@ -1,10 +1,10 @@
 {
-  "versionCode": 1501,
-  "versionName": "0.15.1",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.15.1/EverPlatform-0.15.1.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.15.1/apk/EverPlatform-0.15.1.apk",
-  "size": 6712634,
-  "sha256": "5ef5c5647144dabd5173f02ffba0c281f860fd1be7d9d5ddb6b490b13a2c3809",
-  "notes": "Mail: folder switching, unread badges, reply & forward, on-demand attachment download, storage and server settings in Settings",
+  "versionCode": 1502,
+  "versionName": "0.15.2",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.15.2/EverPlatform-0.15.2.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.15.2/apk/EverPlatform-0.15.2.apk",
+  "size": 6748111,
+  "sha256": "7793e4a0ba714835cef4e7a13468c507e85109d6a2593816e50bc33146480cfd",
+  "notes": "Mail: 10-per-page with load more, offline list cache, tap-to-download and open attachments, compose attachments, server-synced contacts with suggestions, Cc field",
   "publishedAt": "2026-12-21"
 }
