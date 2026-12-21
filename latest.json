@@ -1,10 +1,10 @@
 {
-  "versionCode": 1512,
-  "versionName": "0.15.12",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.15.12/EverPlatform-0.15.12.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.15.12/apk/EverPlatform-0.15.12.apk",
-  "size": 6796030,
-  "sha256": "82617f0929053326fff0df9a99d50ff9e35dcca6cff25282e3863521d3216ce5",
-  "notes": "Export header alignment, updater source order, resumable background download",
+  "versionCode": 1513,
+  "versionName": "0.15.13",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.15.13/EverPlatform-0.15.13.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.15.13/apk/EverPlatform-0.15.13.apk",
+  "size": 7238016,
+  "sha256": "2e44021eb02db0dd5dc622abf567498e8312c8bc00709b5509fc17437d05285f",
+  "notes": "Periodic 15 min inbox check with notification",
   "publishedAt": "2026-12-21"
 }
