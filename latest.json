@@ -1,10 +1,10 @@
 {
-  "versionCode": 1510,
-  "versionName": "0.15.10",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.15.10/EverPlatform-0.15.10.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.15.10/apk/EverPlatform-0.15.10.apk",
-  "size": 6773953,
-  "sha256": "937267bea73825e534037ac9a0ea5f16321706dc19e88e0d53998fbb68ed9a9d",
-  "notes": "Signature inside body box, load-more cached",
+  "versionCode": 1511,
+  "versionName": "0.15.11",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.15.11/EverPlatform-0.15.11.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.15.11/apk/EverPlatform-0.15.11.apk",
+  "size": 6790522,
+  "sha256": "8117b089ddd0ff24b3d0b197db1f219047f39fd72f4fb6d27a7e57d1496353de",
+  "notes": "Reading view divider, cache by mail time, pull to refresh",
   "publishedAt": "2026-12-21"
 }
