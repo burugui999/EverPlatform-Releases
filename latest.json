@@ -1,10 +1,10 @@
 {
-  "versionCode": 1409,
-  "versionName": "0.14.9",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.14.9/EverPlatform-0.14.9.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.14.9/apk/EverPlatform-0.14.9.apk",
-  "size": 6265095,
-  "sha256": "188655705e3cecd4e719c201261e28289b281baf451d97365413670cee832c73",
-  "notes": "Card spacing unified with contact on its own row; share opens the system sheet directly again; menu renamed to data/review sheet.",
+  "versionCode": 1410,
+  "versionName": "0.14.10",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.14.10/EverPlatform-0.14.10.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.14.10/apk/EverPlatform-0.14.10.apk",
+  "size": 6269970,
+  "sha256": "665d7ba84eac80d2606dd24d5cc0deb8e2512094d7309e0f5223ff796f51d3a3",
+  "notes": "Compact action popup anchored to the new menu button; tighter list cards; landscape drops the title row and merges back, search, filter and menu into one line.",
   "publishedAt": "2026-12-21"
 }
