@@ -1,10 +1,10 @@
 {
-  "versionCode": 1514,
-  "versionName": "0.15.14",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.15.14/EverPlatform-0.15.14.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.15.14/apk/EverPlatform-0.15.14.apk",
-  "size": 7242312,
-  "sha256": "9ac29f65c5ae3f3b395ffa5858b470bd967680fea193e1b0329363d70d822b50",
-  "notes": "Exact alarm mail check, boot restore, battery whitelist",
+  "versionCode": 1515,
+  "versionName": "0.15.15",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.15.15/EverPlatform-0.15.15.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.15.15/apk/EverPlatform-0.15.15.apk",
+  "size": 7246062,
+  "sha256": "b6273bf9d6593ca6c6d22bb4dc88afd681c203a4c5fb6932b95b0df2ab77f274",
+  "notes": "Auto inbox refresh on entry, module badges",
   "publishedAt": "2026-12-21"
 }
