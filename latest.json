@@ -1,10 +1,10 @@
 {
-  "versionCode": 1507,
-  "versionName": "0.15.7",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.15.7/EverPlatform-0.15.7.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.15.7/apk/EverPlatform-0.15.7.apk",
-  "size": 6768879,
-  "sha256": "30f4647821e11e27fae7251d6534b308b1a329e821d941c5bc5b91a0531636af",
-  "notes": "Custom mail signature appended to compose body above a divider",
+  "versionCode": 1508,
+  "versionName": "0.15.8",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.15.8/EverPlatform-0.15.8.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.15.8/apk/EverPlatform-0.15.8.apk",
+  "size": 6769093,
+  "sha256": "101ff1a7182095338865f9c8782061d1805256d7444280175a2749020215477a",
+  "notes": "Signature editor moved into the mail page",
   "publishedAt": "2026-12-21"
 }
