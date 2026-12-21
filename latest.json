@@ -1,10 +1,10 @@
 {
-  "versionCode": 1509,
-  "versionName": "0.15.9",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.15.9/EverPlatform-0.15.9.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.15.9/apk/EverPlatform-0.15.9.apk",
-  "size": 6773385,
-  "sha256": "cabdf40d4dc81ec4bbfd7624d9c5f96b368631cdb2254a35b1041ade567f6e42",
-  "notes": "HTML signature separator, signature dialog spacing, list cache eviction by cache time",
+  "versionCode": 1510,
+  "versionName": "0.15.10",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.15.10/EverPlatform-0.15.10.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.15.10/apk/EverPlatform-0.15.10.apk",
+  "size": 6773953,
+  "sha256": "937267bea73825e534037ac9a0ea5f16321706dc19e88e0d53998fbb68ed9a9d",
+  "notes": "Signature inside body box, load-more cached",
   "publishedAt": "2026-12-21"
 }
