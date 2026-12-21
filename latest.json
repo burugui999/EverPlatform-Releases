@@ -1,10 +1,10 @@
 {
-  "versionCode": 1601,
-  "versionName": "0.16.1",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.16.1/EverPlatform-0.16.1.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.16.1/apk/EverPlatform-0.16.1.apk",
-  "size": 7259888,
-  "sha256": "090c072a20b606fd2b8d50475698e98ac41c14a96f85a1e914aa2ae6a1b279ad",
-  "notes": "Weekly module opens OA site with basic auth",
+  "versionCode": 1700,
+  "versionName": "0.17.0",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.17.0/EverPlatform-0.17.0.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.17.0/apk/EverPlatform-0.17.0.apk",
+  "size": 7398234,
+  "sha256": "2756a2fbabedbebcc228aec963f871966e4e8a4aa01c94e45e8424caba0f762c",
+  "notes": "Ask for the system identity check before entering",
   "publishedAt": "2026-12-22"
 }
