@@ -1,10 +1,10 @@
 {
-  "versionCode": 1500,
-  "versionName": "0.15.0",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.15.0/EverPlatform-0.15.0.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.15.0/apk/EverPlatform-0.15.0.apk",
-  "size": 6684107,
-  "sha256": "e247a5ca4ccdba833604eafe54f4bd586c3522f0e3462dabba0077a599ec5e0a",
-  "notes": "New Mail module: IMAP inbox, message viewer, SMTP compose, server settings with 163 enterprise/personal presets.",
+  "versionCode": 1501,
+  "versionName": "0.15.1",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.15.1/EverPlatform-0.15.1.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.15.1/apk/EverPlatform-0.15.1.apk",
+  "size": 6712634,
+  "sha256": "5ef5c5647144dabd5173f02ffba0c281f860fd1be7d9d5ddb6b490b13a2c3809",
+  "notes": "Mail: folder switching, unread badges, reply & forward, on-demand attachment download, storage and server settings in Settings",
   "publishedAt": "2026-12-21"
 }
