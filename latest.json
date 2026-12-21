@@ -1,10 +1,10 @@
 {
-  "versionCode": 1504,
-  "versionName": "0.15.4",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.15.4/EverPlatform-0.15.4.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.15.4/apk/EverPlatform-0.15.4.apk",
-  "size": 6764499,
-  "sha256": "152b12a05c773a1038a7a1705b2c67b1520e849f04a7847aa8f92af3e6bbb65f",
-  "notes": "Mail cache limits with rolling eviction, persisted attachment records, blue Download/View action, new mail row layout",
+  "versionCode": 1505,
+  "versionName": "0.15.5",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.15.5/EverPlatform-0.15.5.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.15.5/apk/EverPlatform-0.15.5.apk",
+  "size": 6765211,
+  "sha256": "2f6a08ec2d8e02a6f9618ee7df96cf6178543601d1c6badfd48ca7b87a0b9784",
+  "notes": "English mail storage folders, attachment state follows files in the cache folder",
   "publishedAt": "2026-12-21"
 }
