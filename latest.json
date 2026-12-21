@@ -1,10 +1,10 @@
 {
-  "versionCode": 1411,
-  "versionName": "0.14.11",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.14.11/EverPlatform-0.14.11.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.14.11/apk/EverPlatform-0.14.11.apk",
-  "size": 6270054,
-  "sha256": "146f63220e6bfd3e1b4c593bc1d04d955784e72ef0094ad139e9eed8bff6fdbe",
-  "notes": "Title bar removed in both orientations with a back button before the search field; card and landscape row paddings tightened.",
+  "versionCode": 1412,
+  "versionName": "0.14.12",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.14.12/EverPlatform-0.14.12.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.14.12/apk/EverPlatform-0.14.12.apk",
+  "size": 6280759,
+  "sha256": "4c93e4352130bf04cd182e1827edf5f1081cf48ebf9bc960d969d61ee8a42bbf",
+  "notes": "Thumbnail column tightened to the text height; smaller search field and filter button.",
   "publishedAt": "2026-12-21"
 }
