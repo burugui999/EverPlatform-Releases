@@ -1,10 +1,10 @@
 {
-  "versionCode": 1502,
-  "versionName": "0.15.2",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.15.2/EverPlatform-0.15.2.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.15.2/apk/EverPlatform-0.15.2.apk",
-  "size": 6748111,
-  "sha256": "7793e4a0ba714835cef4e7a13468c507e85109d6a2593816e50bc33146480cfd",
-  "notes": "Mail: 10-per-page with load more, offline list cache, tap-to-download and open attachments, compose attachments, server-synced contacts with suggestions, Cc field",
+  "versionCode": 1503,
+  "versionName": "0.15.3",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.15.3/EverPlatform-0.15.3.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.15.3/apk/EverPlatform-0.15.3.apk",
+  "size": 6748511,
+  "sha256": "626bf22b0b52a1bfe7ce949eea0a10d1e4ae1f2b8147ab38e58c04f7684fb4a1",
+  "notes": "Fix contacts screen crash, decode attachment names, new mail row style",
   "publishedAt": "2026-12-21"
 }
