@@ -1,0 +1,10 @@
+{
+  "versionCode": 1906,
+  "versionName": "0.19.6",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.19.6/EverPlatform-0.19.6.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.19.6/apk/EverPlatform-0.19.6.apk",
+  "size": 7435522,
+  "sha256": "e1ce84dedd0b42f74fc605267dd479e727c63d8fe92be8c5fa30be02d12bfe62",
+  "notes": "Trial edition groundwork",
+  "publishedAt": "2026-12-22"
+}
