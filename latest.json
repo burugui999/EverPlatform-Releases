@@ -1,10 +1,10 @@
 {
-  "versionCode": 1808,
-  "versionName": "0.18.8",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.18.8/EverPlatform-0.18.8.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.18.8/apk/EverPlatform-0.18.8.apk",
-  "size": 7419030,
-  "sha256": "6729cf909b17f9447104d70fb0cc0e81a07a54c641002f3a576381a3569b7d4c",
-  "notes": "Keep OA session and drafts",
+  "versionCode": 1900,
+  "versionName": "0.19.0",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.19.0/EverPlatform-0.19.0.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.19.0/apk/EverPlatform-0.19.0.apk",
+  "size": 7428566,
+  "sha256": "afe53985fa2ee33d3c06baa5552e545b126200dfd5fa76c8c19fbea42378ea91",
+  "notes": "Configurable OA form account with encrypted password",
   "publishedAt": "2026-12-22"
 }
