@@ -1,10 +1,10 @@
 {
-  "versionCode": 1902,
-  "versionName": "0.19.2",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.19.2/EverPlatform-0.19.2.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.19.2/apk/EverPlatform-0.19.2.apk",
-  "size": 7430062,
-  "sha256": "ec28103010d1d4a583ba47af4083b568b37b0a8ad6e3a4b25c2e498119fd161b",
-  "notes": "Grouped settings page and removed explanatory labels",
+  "versionCode": 1903,
+  "versionName": "0.19.3",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.19.3/EverPlatform-0.19.3.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.19.3/apk/EverPlatform-0.19.3.apk",
+  "size": 7430166,
+  "sha256": "ea3e90f5c86b93badf1c307e0241404f358a639c676e6acce7f74c3eba2616b8",
+  "notes": "Dividers between settings sections",
   "publishedAt": "2026-12-22"
 }
