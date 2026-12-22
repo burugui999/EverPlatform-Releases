@@ -1,10 +1,10 @@
 {
-  "versionCode": 1805,
-  "versionName": "0.18.5",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.18.5/EverPlatform-0.18.5.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.18.5/apk/EverPlatform-0.18.5.apk",
-  "size": 7415054,
-  "sha256": "fd56d8c9d5b62489995aacf184e3d29132f373aab8067239c8c0b9983bff0638",
-  "notes": "Mail list refreshes when a new mail is reported",
+  "versionCode": 1806,
+  "versionName": "0.18.6",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.18.6/EverPlatform-0.18.6.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.18.6/apk/EverPlatform-0.18.6.apk",
+  "size": 7480500,
+  "sha256": "5d1049b49eff609d04ce9a589163a33690ae2caf6fb538b9f793f9bca138a656",
+  "notes": "Fetch mail only on startup, pull to refresh and background check; weekly session reset",
   "publishedAt": "2026-12-22"
 }
