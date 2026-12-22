@@ -1,10 +1,10 @@
 {
-  "versionCode": 1907,
-  "versionName": "0.19.7",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.19.7-trial/EverPlatform-trial-0.19.7.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.19.7-trial/trial/EverPlatform-trial-0.19.7.apk",
-  "size": 6021825,
-  "sha256": "e960978b419ba3be33a46780f27a48192df9a57145f9c40cae7fcc8cb84cc61f",
-  "notes": "Work orders only",
+  "versionCode": 1908,
+  "versionName": "0.19.8",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.19.8-trial/EverPlatform-trial-0.19.8.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.19.8-trial/trial/EverPlatform-trial-0.19.8.apk",
+  "size": 6021889,
+  "sha256": "b18bd831770458dd56f1bc3a0f8bf025fa491aa4c24740cd6a9bae912f12b1c9",
+  "notes": "Green icon, work orders only",
   "publishedAt": "2026-12-22"
 }
