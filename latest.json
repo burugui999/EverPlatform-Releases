@@ -1,10 +1,10 @@
 {
-  "versionCode": 1907,
-  "versionName": "0.19.7",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.19.7/EverPlatform-0.19.7.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.19.7/apk/EverPlatform-0.19.7.apk",
-  "size": 7438062,
-  "sha256": "0d553b879063ac4b92d20c546109807e4e0b2007d21652ae132356597d07ae7a",
-  "notes": "No hardcoded OA account",
+  "versionCode": 1910,
+  "versionName": "0.19.10",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.19.10/EverPlatform-0.19.10.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.19.10/apk/EverPlatform-0.19.10.apk",
+  "size": 7436486,
+  "sha256": "6f66fd0b6470ce472bfd6af5e17c089a504d82b6ae08427ca50013d9252cc59a",
+  "notes": "Rolled back to the 0.19.3 behaviour, single build again",
   "publishedAt": "2026-12-22"
 }
