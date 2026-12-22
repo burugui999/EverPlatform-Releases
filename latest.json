@@ -1,10 +1,10 @@
 {
-  "versionCode": 1807,
-  "versionName": "0.18.7",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.18.7/EverPlatform-0.18.7.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.18.7/apk/EverPlatform-0.18.7.apk",
-  "size": 7481432,
-  "sha256": "573c51e35d930258b379c96a176f11328f1a4d9aa01dd7a7bba3092947f29e3e",
-  "notes": "Fresh session for every weekly report sign-in",
+  "versionCode": 1808,
+  "versionName": "0.18.8",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.18.8/EverPlatform-0.18.8.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.18.8/apk/EverPlatform-0.18.8.apk",
+  "size": 7419030,
+  "sha256": "6729cf909b17f9447104d70fb0cc0e81a07a54c641002f3a576381a3569b7d4c",
+  "notes": "Keep OA session and drafts",
   "publishedAt": "2026-12-22"
 }
