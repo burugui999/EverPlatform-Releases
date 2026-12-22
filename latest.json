@@ -1,10 +1,10 @@
 {
-  "versionCode": 1801,
-  "versionName": "0.18.1",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.18.1/EverPlatform-0.18.1.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.18.1/apk/EverPlatform-0.18.1.apk",
-  "size": 7407326,
-  "sha256": "b30f81a649857b05a7bd1abd7ca979ee04105aed54d48284dbaed1f99d2a336f",
-  "notes": "Sync the weekly OA mail on startup, stable work order hint",
+  "versionCode": 1802,
+  "versionName": "0.18.2",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.18.2/EverPlatform-0.18.2.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.18.2/apk/EverPlatform-0.18.2.apk",
+  "size": 7473905,
+  "sha256": "5af33ec3b71fb99ebdea8ced60f502904e7bf1ef7a104a157715ee3614e66ccb",
+  "notes": "Update prompt on any screen, ignore a version",
   "publishedAt": "2026-12-22"
 }
