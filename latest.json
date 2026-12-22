@@ -1,10 +1,10 @@
 {
-  "versionCode": 1900,
-  "versionName": "0.19.0",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.19.0/EverPlatform-0.19.0.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.19.0/apk/EverPlatform-0.19.0.apk",
-  "size": 7428566,
-  "sha256": "afe53985fa2ee33d3c06baa5552e545b126200dfd5fa76c8c19fbea42378ea91",
-  "notes": "Configurable OA form account with encrypted password",
+  "versionCode": 1901,
+  "versionName": "0.19.1",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.19.1/EverPlatform-0.19.1.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.19.1/apk/EverPlatform-0.19.1.apk",
+  "size": 7428890,
+  "sha256": "3dae34ee94dc55402a63dbf0951c042f878ab325e25b8ca58a2d50b920976876",
+  "notes": "Do not auto sign in after a manual logout",
   "publishedAt": "2026-12-22"
 }
