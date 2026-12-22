@@ -1,10 +1,10 @@
 {
-  "versionCode": 10000,
-  "versionName": "1.0.0",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v1.0.0/EverPlatform-1.0.0.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v1.0.0/apk/EverPlatform-1.0.0.apk",
-  "size": 6016897,
-  "sha256": "964c885ae63fdbeaa6c0f71629a189c1a4a94fa012f9d525e07b489d319e2af9",
-  "notes": "First signed release",
+  "versionCode": 1905,
+  "versionName": "0.19.5",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.19.5/EverPlatform-0.19.5.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.19.5/apk/EverPlatform-0.19.5.apk",
+  "size": 7434210,
+  "sha256": "6f95c9a841a88202c066d930ae5e06f5290e86c6370ae47e1c2012e0bc442bac",
+  "notes": "Proguard keep rules and mapping archive",
   "publishedAt": "2026-12-22"
 }
