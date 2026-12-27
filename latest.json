@@ -1,10 +1,10 @@
 {
-  "versionCode": 1911,
-  "versionName": "0.19.11",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.19.11/EverPlatform-0.19.11.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.19.11/apk/EverPlatform-0.19.11.apk",
-  "size": 7446058,
-  "sha256": "9523de63bb5238c93b230844a4c77a0a9cf62815b2f8f37b09db984678ef95dd",
-  "notes": "Crash log capture with in-app viewer and copy; fix mail storage label never refreshing",
-  "publishedAt": "2026-12-22"
+  "versionCode": 1912,
+  "versionName": "0.19.12",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.19.12/EverPlatform-0.19.12.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.19.12/apk/EverPlatform-0.19.12.apk",
+  "size": 7518001,
+  "sha256": "70c0fd5b8b3b2d9fdf416cff4bad143aaa078ffb77c77f0e0f165f992f8d3ab3",
+  "notes": "Gate every activity so notification tap cannot bypass the unlock prompt; relock 30s after leaving foreground",
+  "publishedAt": "2026-12-28"
 }
