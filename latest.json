@@ -1,10 +1,10 @@
 {
-  "versionCode": 1912,
-  "versionName": "0.19.12",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.19.12/EverPlatform-0.19.12.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.19.12/apk/EverPlatform-0.19.12.apk",
-  "size": 7518001,
-  "sha256": "70c0fd5b8b3b2d9fdf416cff4bad143aaa078ffb77c77f0e0f165f992f8d3ab3",
-  "notes": "Gate every activity so notification tap cannot bypass the unlock prompt; relock 30s after leaving foreground",
+  "versionCode": 1913,
+  "versionName": "0.19.13",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.19.13/EverPlatform-0.19.13.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.19.13/apk/EverPlatform-0.19.13.apk",
+  "size": 7483425,
+  "sha256": "f303f39fe1ad6e9e9fc499101466bd7adedcd383e039b565f0cc2933cfe0ce3d",
+  "notes": "Work order detail merges region and unit into one field without separators",
   "publishedAt": "2026-12-28"
 }
