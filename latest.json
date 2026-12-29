@@ -1,10 +1,10 @@
 {
-  "versionCode": 2003,
-  "versionName": "0.20.3",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.20.3/EverPlatform-0.20.3.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.20.3/apk/EverPlatform-0.20.3.apk",
-  "size": 7492859,
-  "sha256": "aed461b8bd48f12b3fb7038a82325c8b9c5274929dc2262d36386f20d4b9a4cc",
-  "notes": "Mail archives sent messages into the server Sent folder; 30 min unlock window; audio settings grouped under note settings",
+  "versionCode": 2004,
+  "versionName": "0.20.4",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.20.4/EverPlatform-0.20.4.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.20.4/apk/EverPlatform-0.20.4.apk",
+  "size": 7494359,
+  "sha256": "daea547fd5a55b17e4e4597487cf9f8e345d6b69f651c2c6f6977c9cbea8ecb1",
+  "notes": "Settings: recording group under note settings with clear usage text; fix clear-all-recordings action",
   "publishedAt": "2026-12-29"
 }
