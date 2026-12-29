@@ -1,10 +1,10 @@
 {
-  "versionCode": 2000,
-  "versionName": "0.20.0",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.20.0/EverPlatform-0.20.0.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.20.0/apk/EverPlatform-0.20.0.apk",
-  "size": 7483592,
-  "sha256": "feaa4626b2dbe3c95c5443a2c4c2766030809cfc58172259bdaefd7bb151d50e",
-  "notes": "Note audio: record and play back clips inside a note; clip length and storage limits, optional audio in backup",
+  "versionCode": 2001,
+  "versionName": "0.20.1",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.20.1/EverPlatform-0.20.1.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.20.1/apk/EverPlatform-0.20.1.apk",
+  "size": 7491179,
+  "sha256": "351dcfb2ad8df55f786e4a220e20504197ba9aed1286147ac2cc7948e7990679",
+  "notes": "Note audio tag lands at the cursor, mic icon, playback progress bar",
   "publishedAt": "2026-12-29"
 }
