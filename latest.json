@@ -1,10 +1,10 @@
 {
-  "versionCode": 2101,
-  "versionName": "0.21.1",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.21.1/EverPlatform-0.21.1.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.21.1/apk/EverPlatform-0.21.1.apk",
-  "size": 7505016,
-  "sha256": "7a28b82886932192a645d9ddfb56ccee3f9a19c82f6791eec07e7327090c98e7",
-  "notes": "Fix: visible overflow menu on notes/weekly/mail so module settings can be reached",
+  "versionCode": 2102,
+  "versionName": "0.21.2",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.21.2/EverPlatform-0.21.2.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.21.2/apk/EverPlatform-0.21.2.apk",
+  "size": 7506932,
+  "sha256": "de7c09f3e8f204432beffb969cb8610a5dac9d6d6d34123270cba83df9fc41cd",
+  "notes": "Note: player bar above body, blue [recording] markers, no caret over markers",
   "publishedAt": "2026-12-29"
 }
