@@ -1,10 +1,10 @@
 {
-  "versionCode": 2100,
-  "versionName": "0.21.0",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.21.0/EverPlatform-0.21.0.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.21.0/apk/EverPlatform-0.21.0.apk",
-  "size": 7504079,
-  "sha256": "383e185fd8ecda26c82e6279a030acd784d5f95fbb3102f513a49a82e983bc34",
-  "notes": "Module settings moved into each module's overflow menu; global settings keeps general and backup only",
+  "versionCode": 2101,
+  "versionName": "0.21.1",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.21.1/EverPlatform-0.21.1.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.21.1/apk/EverPlatform-0.21.1.apk",
+  "size": 7505016,
+  "sha256": "7a28b82886932192a645d9ddfb56ccee3f9a19c82f6791eec07e7327090c98e7",
+  "notes": "Fix: visible overflow menu on notes/weekly/mail so module settings can be reached",
   "publishedAt": "2026-12-29"
 }
