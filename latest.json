@@ -1,10 +1,10 @@
 {
-  "versionCode": 2001,
-  "versionName": "0.20.1",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.20.1/EverPlatform-0.20.1.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.20.1/apk/EverPlatform-0.20.1.apk",
-  "size": 7491179,
-  "sha256": "351dcfb2ad8df55f786e4a220e20504197ba9aed1286147ac2cc7948e7990679",
-  "notes": "Note audio tag lands at the cursor, mic icon, playback progress bar",
+  "versionCode": 2002,
+  "versionName": "0.20.2",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.20.2/EverPlatform-0.20.2.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.20.2/apk/EverPlatform-0.20.2.apk",
+  "size": 7491619,
+  "sha256": "7d341d67e85ca9ee2c5fff1fa7f287c78aa150594a4958a8e9697128f6f6d8af",
+  "notes": "Mail: load more now pages by server cursor, fixes stalling past the cache limit",
   "publishedAt": "2026-12-29"
 }
