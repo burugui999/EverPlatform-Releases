@@ -1,10 +1,10 @@
 {
-  "versionCode": 2103,
-  "versionName": "0.21.3",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.21.3/EverPlatform-0.21.3.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.21.3/apk/EverPlatform-0.21.3.apk",
-  "size": 7505724,
-  "sha256": "ddd825bb4db604065de950931c9e5cf0211f5ba81b8df4d70e285a7cb88b091e",
-  "notes": "Weekly OA account picked at random; unlock lasts until midnight; changelog tab removed",
+  "versionCode": 2104,
+  "versionName": "0.21.4",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.21.4/EverPlatform-0.21.4.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.21.4/apk/EverPlatform-0.21.4.apk",
+  "size": 7511656,
+  "sha256": "807ce5f6ba027ffb221db02dac337c7a3fddc37a3cfdb5291cb2282edd35e000",
+  "notes": "Weekly page shows this week's order summary above the OA page",
   "publishedAt": "2026-12-30"
 }
