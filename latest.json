@@ -1,10 +1,10 @@
 {
-  "versionCode": 2200,
-  "versionName": "0.22.0",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.22.0/EverPlatform-0.22.0.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.22.0/apk/EverPlatform-0.22.0.apk",
-  "size": 7528800,
-  "sha256": "5a5e7a355673f6a76d15ce3b186e0751ecbbb278450134d976cd21038f02d7a9",
-  "notes": "Add send review sheet through the built-in SMTP config",
+  "versionCode": 2201,
+  "versionName": "0.22.1",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.22.1/EverPlatform-0.22.1.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.22.1/apk/EverPlatform-0.22.1.apk",
+  "size": 7530552,
+  "sha256": "3f2dc8df1693eda512e13308f329dc9a7a9d5ce6bfe1d83d6147a5406efb327e",
+  "notes": "Review sheet header colored blue, orange and green with white text",
   "publishedAt": "2026-12-31"
 }
