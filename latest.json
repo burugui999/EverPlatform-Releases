@@ -1,10 +1,10 @@
 {
-  "versionCode": 2106,
-  "versionName": "0.21.6",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.21.6/EverPlatform-0.21.6.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.21.6/apk/EverPlatform-0.21.6.apk",
-  "size": 7512900,
-  "sha256": "8bc28cb270a36fc42b587fd7d8f388d6f1e5e93f7cd4cd2e234e25c58f0fd3ad",
-  "notes": "Audit sheet: hours before status on business and general sheets",
+  "versionCode": 2107,
+  "versionName": "0.21.7",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.21.7/EverPlatform-0.21.7.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.21.7/apk/EverPlatform-0.21.7.apk",
+  "size": 7514444,
+  "sha256": "e0216c2e094b46214fba983bd3e74b5464bebe470ae8aa5d769ac81befa76f3d",
+  "notes": "Share review sheet: subject is the file name, body lists per-sheet counts",
   "publishedAt": "2026-12-31"
 }
