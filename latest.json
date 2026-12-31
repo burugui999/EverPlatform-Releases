@@ -1,10 +1,10 @@
 {
-  "versionCode": 2104,
-  "versionName": "0.21.4",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.21.4/EverPlatform-0.21.4.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.21.4/apk/EverPlatform-0.21.4.apk",
-  "size": 7511656,
-  "sha256": "807ce5f6ba027ffb221db02dac337c7a3fddc37a3cfdb5291cb2282edd35e000",
-  "notes": "Weekly page shows this week's order summary above the OA page",
-  "publishedAt": "2026-12-30"
+  "versionCode": 2105,
+  "versionName": "0.21.5",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.21.5/EverPlatform-0.21.5.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.21.5/apk/EverPlatform-0.21.5.apk",
+  "size": 7512900,
+  "sha256": "e93d007e09125c3b74fce7a500c867bfa03e2061638b940df5338732983b37e0",
+  "notes": "Rename export columns, drop hours on ops sheet, name sheets by category",
+  "publishedAt": "2026-12-31"
 }
