@@ -1,10 +1,10 @@
 {
-  "versionCode": 2105,
-  "versionName": "0.21.5",
-  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.21.5/EverPlatform-0.21.5.apk",
-  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.21.5/apk/EverPlatform-0.21.5.apk",
+  "versionCode": 2106,
+  "versionName": "0.21.6",
+  "apkUrl": "https://github.com/burugui999/EverPlatform-Releases/releases/download/v0.21.6/EverPlatform-0.21.6.apk",
+  "apkMirror": "https://cdn.jsdelivr.net/gh/burugui999/EverPlatform-Releases@v0.21.6/apk/EverPlatform-0.21.6.apk",
   "size": 7512900,
-  "sha256": "e93d007e09125c3b74fce7a500c867bfa03e2061638b940df5338732983b37e0",
-  "notes": "Rename export columns, drop hours on ops sheet, name sheets by category",
+  "sha256": "8bc28cb270a36fc42b587fd7d8f388d6f1e5e93f7cd4cd2e234e25c58f0fd3ad",
+  "notes": "Audit sheet: hours before status on business and general sheets",
   "publishedAt": "2026-12-31"
 }
